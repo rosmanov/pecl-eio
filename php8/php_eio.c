@@ -761,7 +761,7 @@ static int php_eio_res_cb(eio_req *req)
 				 * Since req is destroyed later, data stored in req should be
 				 * duplicated */
 				if (EIO_RESULT(req) != -1) {
-					ZVAL_STRINGL(&params[1], EIO_BUF(req), req->size);
+					ZVAL_STRINGL(&params[1], EIO_BUF(req), EIO_RESULT(req));
 				} else {
 					ZVAL_NULL(&params[1]);
 				}
