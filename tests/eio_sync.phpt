@@ -1,5 +1,7 @@
 --TEST--
 Check for eio_sync, eio_fsync, eio_fdatasync functions' basic behaviour
+--CONFLICTS--
+eio-temp-file
 --FILE--
 <?php 
 

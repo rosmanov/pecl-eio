@@ -1,5 +1,7 @@
 --TEST--
 Check for eio_fallocate function basic behaviour
+--CONFLICTS--
+eio-temp-file
 --SKIPIF--
 <?php if (PHP_OS != "Linux") die("skip, only for linux"); ?>
 --FILE--

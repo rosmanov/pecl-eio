@@ -1,5 +1,7 @@
 --TEST--
 Check for eio_read function basic behaviour
+--CONFLICTS--
+eio-temp-file
 --SKIPIF--
 --FILE--
 <?php 

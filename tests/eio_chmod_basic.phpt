@@ -1,5 +1,7 @@
 --TEST--
 Check for eio_chmod function basic behaviour
+--CONFLICTS--
+eio-temp-file
 --FILE--
 <?php 
 $temp_filename = "eio-temp-file.tmp";

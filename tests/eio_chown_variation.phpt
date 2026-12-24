@@ -1,5 +1,7 @@
 --TEST--
 Check for eio_chown function basic behaviour
+--CONFLICTS--
+eio-temp-file
 --SKIPIF--
 <?php
 if (!extension_loaded('posix')) {

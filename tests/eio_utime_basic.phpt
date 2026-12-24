@@ -1,5 +1,7 @@
 --TEST--
 Check for eio_utime function basic behaviour
+--CONFLICTS--
+eio-temp
 --FILE--
 <?php 
 $temp_filename = "eio-temp.tmp";
