@@ -1,5 +1,9 @@
 # Changelog
 
+## 4.0.2 (2026-12-24)
+
+- Fixed `eio_read()` callback result (#28): it is now truncated to the number of bytes actually read instead of the requested length, which exposed uninitialised memory on short reads.
+
 ## 4.0.1 (2026-11-15)
 
 - Documented PIE installation.
